@@ -6,7 +6,6 @@
 [![codecov](https://codecov.io/gh/RumenDamyanov/rust-seo/branch/master/graph/badge.svg)](https://codecov.io/gh/RumenDamyanov/rust-seo)
 [![crates.io](https://img.shields.io/crates/v/rumenx-seo.svg)](https://crates.io/crates/rumenx-seo)
 [![docs.rs](https://docs.rs/rumenx-seo/badge.svg)](https://docs.rs/rumenx-seo)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE.md)
 
 `rumenx-seo` builds meta tags, Open Graph tags, Twitter cards, and JSON-LD from values you already have. It also scores those fields, and it can check a fragment of HTML for one `h1` and image `alt` text. It does not call an AI provider, fetch a page, or depend on a web framework.
 
