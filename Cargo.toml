@@ -1,0 +1,31 @@
+[package]
+name = "rumenx-seo"
+version = "0.1.0-beta.1"
+edition = "2024"
+rust-version = "1.85"
+authors = ["Rumen Damyanov <contact@rumenx.com>"]
+description = "Deterministic meta tags, JSON-LD, and SEO scoring"
+license = "MIT"
+repository = "https://github.com/RumenDamyanov/rust-seo"
+homepage = "https://github.com/RumenDamyanov/rust-seo"
+readme = "README.md"
+keywords = ["seo", "meta", "json-ld", "opengraph", "schema"]
+categories = ["web-programming"]
+include = [
+    "/src/**",
+    "/Cargo.toml",
+    "/Cargo.lock",
+    "/LICENSE.md",
+    "/README.md",
+    "/CHANGELOG.md",
+    "/CODE_OF_CONDUCT.md",
+    "/CONTRIBUTING.md",
+    "/SECURITY.md",
+    "/FUNDING.md",
+    "/Makefile",
+]
+
+[dependencies]
+chrono = { version = "0.4", default-features = false, features = ["std"] }
+thiserror = "2"
+url = "2"
